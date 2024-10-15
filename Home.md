@@ -20,8 +20,7 @@ Image Previews as Well as Links Provided For All Resources
 
 ## Admin Storyboard
 
-![CMPUT 301 Storyboard (1)](https://github.com/user-attachments/assets/6f2c2dfd-4f3f-4590-bd72-695b35743bae)
-
+![CMPUT 301 Storyboard (1)](https://github.com/user-attachments/assets/cca7f7b3-bc64-46c7-91a6-9315e754b763)
 
 # [Storyboard Doc]
 
