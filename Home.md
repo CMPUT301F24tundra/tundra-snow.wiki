@@ -24,4 +24,5 @@ Image Previews as Well as Links Provided For All Resources
 
 # [Storyboard Doc]
 
-[CMPUT 301 Project Storyboard.pdf](https://github.com/user-attachments/files/17385311/CMPUT.301.Project.Storyboard.pdf)
+[CMPUT 301 Project Storyboard.pdf](https://github.com/user-attachments/files/17385438/CMPUT.301.Project.Storyboard.pdf)
+
