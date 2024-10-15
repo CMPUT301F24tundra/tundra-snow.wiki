@@ -16,7 +16,7 @@ Image Previews as Well as Links Provided For All Resources
 
 ## Organizer Storyboard
 
-![CMPUT 301 Storyboard](https://github.com/user-attachments/assets/5d239028-243d-4f0c-bb4a-7bb9994f24ed)
+![CMPUT 301 Storyboard](https://github.com/user-attachments/assets/81fe2ad3-d1e4-43fc-a8a9-d9f34a784915)
 
 ## Admin Storyboard
 
