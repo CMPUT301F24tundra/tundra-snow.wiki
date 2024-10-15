@@ -1,3 +1,5 @@
+Image Previews as Well as Links Provided For All Resources
+
 # [CRC Cards]
 
 [CRC.-.Event.Lottery.System.Application.pdf](https://github.com/user-attachments/files/17382292/CRC.-.Event.Lottery.System.Application.pdf)
