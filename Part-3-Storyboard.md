@@ -10,4 +10,4 @@
 
 ## Admin Storyboard
 
-![image](https://github.com/user-attachments/assets/e7f2942d-81ee-4fd7-815d-5e4ecffe5be9)
+![image](https://github.com/user-attachments/assets/ab7e58bc-0473-4bf0-8ad1-62076753e7b3)
