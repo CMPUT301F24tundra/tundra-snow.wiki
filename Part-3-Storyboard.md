@@ -11,3 +11,6 @@
 ## Admin Storyboard
 
 ![image](https://github.com/user-attachments/assets/ab7e58bc-0473-4bf0-8ad1-62076753e7b3)
+
+## Detailed User and Organizer View:
+
