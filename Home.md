@@ -8,7 +8,7 @@ Image Previews as Well as Links Provided For All Resources
 
 # [Storyboard Figma]
 
-(https://www.figma.com/design/OBz1FMtOFPnXRxOCbn6pEX/CMPUT-301-Storyboard?node-id=0-1&node-type=canvas&t=vl2Ovgl2tEPMfokL-0)
+(https://www.figma.com/design/c7tau8tMO7FuhiblLaW5bg/CMPUT-301-Storyboard-(Copy)?node-id=0-1&node-type=canvas&t=hMkmZ21MqSYEND5T-0)
 
 ## User Storyboard
 
