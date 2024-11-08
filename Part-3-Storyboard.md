@@ -37,6 +37,7 @@ Participant wait-list, and the cancelled, chosen, enrolled participant lists wer
 # Admin pages
 
 Minor UI changes, delete icon changed to delete button
+
 ![image](https://github.com/user-attachments/assets/603d48c3-cb5e-40a1-baad-cf2b0995be74)
 
 
