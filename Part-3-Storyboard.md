@@ -34,5 +34,10 @@ Facility profile and create event pages were updated
 Participant wait-list, and the cancelled, chosen, enrolled participant lists were changed from pop-ups to activities and UI has been updated
 ![image](https://github.com/user-attachments/assets/e83b1519-aa61-44b6-8854-43fbc80583c1)
 
+# Admin pages
+
+Minor UI changes, delete icon changed to delete button
+![image](https://github.com/user-attachments/assets/603d48c3-cb5e-40a1-baad-cf2b0995be74)
+
 
 
