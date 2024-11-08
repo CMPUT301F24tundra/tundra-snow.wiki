@@ -31,4 +31,7 @@ Image Previews as Well as Links Provided For All Resources
 
 [UML Draw.io Link](https://drive.google.com/file/d/11tbgvVjy-Y0rurFylU-CFKQUv_b4STFd/view?usp=sharing)
 
+# Sprint Planning Doc
+
+[Tundra - Sprint Planning and Reviews.pdf](https://github.com/user-attachments/files/17679321/Tundra.-.Sprint.Planning.and.Reviews.pdf)
 
