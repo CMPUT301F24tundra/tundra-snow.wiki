@@ -27,7 +27,7 @@ Image Previews as Well as Links Provided For All Resources
 [CMPUT 301 Project Storyboard.pdf](https://github.com/user-attachments/files/17385438/CMPUT.301.Project.Storyboard.pdf)
 
 # Object Oriented Design - UML Diagram
-![CMPUT301_UML_Part3](https://github.com/user-attachments/assets/1d9b0728-4c2e-45f9-bce0-95f8157df44c)
+![CMPUT301_UML_Part4 drawio (1)](https://github.com/user-attachments/assets/1780ca7a-6a51-44bc-b55c-5811bd2e64f1)
 
 [UML Draw.io Link](https://drive.google.com/file/d/11tbgvVjy-Y0rurFylU-CFKQUv_b4STFd/view?usp=sharing)
 
