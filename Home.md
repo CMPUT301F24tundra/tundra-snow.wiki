@@ -1,24 +1,12 @@
 Image Previews as Well as Links Provided For All Resources
 
-# [Storyboard Figma]
+# Storyboard
+[Storyboard Link](https://www.figma.com/design/c7tau8tMO7FuhiblLaW5bg/CMPUT-301-Storyboard-(Copy)?node-id=0-1&node-type=canvas&t=D6fMSqyKetpTroSO-0)
+Since part 3 there have been links added between admin and non-admin pages. All screens can be seen linked together on the "user page."
+![image](https://github.com/user-attachments/assets/a58af502-1841-4674-b190-9013b4d36660)
 
-(https://www.figma.com/design/OBz1FMtOFPnXRxOCbn6pEX/CMPUT-301-Storyboard?node-id=0-1&node-type=canvas&t=vl2Ovgl2tEPMfokL-0)
-
-## User Storyboard
-
-![CMPUT 301 Storyboard](https://github.com/user-attachments/assets/40e35edc-f1e8-4c1f-9e39-ebf5dd800628)
-
-## Organizer Storyboard
-
-![CMPUT 301 Storyboard](https://github.com/user-attachments/assets/81fe2ad3-d1e4-43fc-a8a9-d9f34a784915)
-
-## Admin Storyboard
-
-![CMPUT 301 Storyboard (1)](https://github.com/user-attachments/assets/cca7f7b3-bc64-46c7-91a6-9315e754b763)
-
-# [Storyboard Doc]
-
-[CMPUT 301 Project Storyboard.pdf](https://github.com/user-attachments/files/17385438/CMPUT.301.Project.Storyboard.pdf)
+Below are the new links between admins and other users shown in more detail. 
+![image](https://github.com/user-attachments/assets/71f0ab93-48de-4a89-a481-ff4bc1e97441)
 
 # Object Oriented Design - UML Diagram
 ![CMPUT301_UML_Part4 drawio (1)](https://github.com/user-attachments/assets/1780ca7a-6a51-44bc-b55c-5811bd2e64f1)
