@@ -1,5 +1,4 @@
 CRC Cards changed to markdown.
-# WORK IN PROGRESS, STILL MUST BE UPDATED TO REFLECT HOW THE APP IS 
 ## Profile
 | Responsibilities | Collaborators |
 | --- | ----------- |
@@ -51,5 +50,4 @@ CRC Cards changed to markdown.
 | Responsibilities | Collaborators |
 | --- | ----------- |
 | Contains the poster uploaded by an Organizer to an Event | Event |
-
-
+## FirebaseService
