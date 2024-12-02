@@ -1,5 +1,5 @@
 CRC Cards changed to markdown.
-# STILL MUST BE UPDATED TO REFLECT 
+# WORK IN PROGRESS, STILL MUST BE UPDATED TO REFLECT HOW THE APP IS 
 ## Profile
 | Responsibilities | Collaborators |
 | --- | ----------- |
