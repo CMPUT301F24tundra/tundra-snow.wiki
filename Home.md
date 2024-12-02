@@ -1,11 +1,5 @@
 Image Previews as Well as Links Provided For All Resources
 
-# [CRC Cards]
-
-[CRC.-.Event.Lottery.System.Application.pdf](https://github.com/user-attachments/files/17382292/CRC.-.Event.Lottery.System.Application.pdf)
-
-![Screenshot 2024-10-15 131237](https://github.com/user-attachments/assets/97b04c73-2c67-47df-8b00-df3f6992d81f)
-
 # [Storyboard Figma]
 
 (https://www.figma.com/design/OBz1FMtOFPnXRxOCbn6pEX/CMPUT-301-Storyboard?node-id=0-1&node-type=canvas&t=vl2Ovgl2tEPMfokL-0)
