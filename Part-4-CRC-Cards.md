@@ -51,3 +51,28 @@ CRC Cards changed to markdown.
 | --- | ----------- |
 | Contains the poster uploaded by an Organizer to an Event | Event |
 ## FirebaseService
+| Responsibilities | Collaborators |
+| --- | ----------- |
+| Store event details, attendee lists, and updates in firebase | Organizer |
+| handle real time check in status updates | Event |
+| | Entrant|
+| | EventPoster|
+## NotificationSystem
+| Responsibilities | Collaborators |
+| --- | ----------- |
+| Send notifications to Entrants about lottery results, invitaions, and event updates | Entrant |
+| manage subcriptions preferences for notifications | Administrator |
+| handle Push Notifications using Firebase | Organizer |
+| | FirebaseService |
+| | Event |
+## CancelledList
+| Responsibilities | Collaborators |
+| --- | ----------- |
+| store profiles of Entrants who cancled their participation in an Event | Profile |
+| Allow organizer to view the list of canceld participants | |
+| Update cancled list when entrants cancle their spot| |
+| Send notifications to cancled Entrants| |
+## EventList
+| Responsibilities | Collaborators |
+| --- | ----------- |
+| interface for the events | Event |
